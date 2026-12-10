@@ -55,6 +55,7 @@ PAPERS_DATA = DATA / "papers"
 RUNS_DATA = DATA / "runs"
 
 REPO_URL = "https://github.com/catzwu/ai-impact-meta-review"
+PAPER_URL = f"{REPO_URL}/blob/main/Occupation_level_AI_Augmentation_Estimation%20%289%29.pdf"
 # GitHub Pages custom domain. main() rewrites docs/ from scratch, so it must re-emit
 # docs/CNAME itself — otherwise the next rebuild deletes it and Pages drops the domain.
 SITE_DOMAIN = "ai-impact.catzwu.com"
@@ -274,7 +275,7 @@ def _header(active: str) -> str:
         ("parameters.html", "Method", "parameters"),
         ("transitions.html", "Transitions", "transitions"),
     ]
-    return site_theme.masthead(items, active, home_href="index.html", external=[(REPO_URL, "GitHub")])
+    return site_theme.masthead(items, active, home_href="index.html", external=[(PAPER_URL, "Paper"), (REPO_URL, "GitHub")])
 
 
 _FOOTER = f"""<footer class="site"><div class="wrap">
