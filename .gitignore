@@ -28,3 +28,4 @@ outputs/final/*.pre_review.csv
 
 # Loose scratch screenshots at repo root
 /*.png
+.claude/
